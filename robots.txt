@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saudi-salary-gosi.pages.dev/sitemap.xml
